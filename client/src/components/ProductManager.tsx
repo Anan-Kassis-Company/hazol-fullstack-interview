@@ -21,14 +21,10 @@ export default function ProductManager() {
       .finally(() => setLoading(false));
   }, []);
 
-  // TODO TASK 1: Filter products by name using the search input (case-insensitive).
   const visibleProducts = products;
 
   async function addProduct(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    // TODO TASK 3: Send POST /api/products with { name, price }.
-    // On success, update the displayed list and clear the form.
-    // Display a useful error message if the request fails.
     void name;
     void price;
     setError('Add product has not been implemented yet.');
